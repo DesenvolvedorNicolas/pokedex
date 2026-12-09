@@ -1,0 +1,14 @@
+{
+  "name": "pokedex-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pokédex: API Node.js (Vercel Functions), Neon (PostgreSQL) e frontend responsivo",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node --env-file=.env dev.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  }
+}
